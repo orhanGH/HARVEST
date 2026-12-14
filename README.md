@@ -33,3 +33,7 @@ Backend installation requirements vary; see the corresponding `INSTALL.md` files
 - `scripts/marvin/` — Marvin/Tesseract setup and deployment helpers
 
 **Current repository note:** this checkout contains the `scripts/` tree but no root package manifest or the `harvest_ocr` package imported by `scripts/pipeline/run_pipeline.py`. Treat that entry point as requiring the corresponding package to be supplied before running it; use the backend-specific setup guides for the available OCR wrappers.
+
+## About me
+
+Hi, I'm **Orhan Ugur** ([@orhanGH](https://github.com/orhanGH)). This repository is part of my work in machine learning, physics, data processing, and software development.
